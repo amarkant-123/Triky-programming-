@@ -11,6 +11,6 @@ DESC employees  //you can check how many column is created.
 
 INSERT INTO employees Vaues (employee_id, first_name, last_name, salary, department_id)
 INSERT INTO employees VALUES (101, 'Ram', 'Kumar', 75000, 1);
-INSERT INTO employees VALUES (101, 'Sita', 'Kumari', 95000, 2);
-INSERT INTO employees VALUES (101, 'Lakshan', 'Kumar', 85000,3);
-INSERT INTO employees VALUES (101, 'Urmila', 'Kumari', 90000, 4);
+INSERT INTO employees VALUES (102, 'Sita', 'Kumari', 95000, 2);
+INSERT INTO employees VALUES (103, 'Lakshan', 'Kumar', 85000,3);
+INSERT INTO employees VALUES (104, 'Urmila', 'Kumari', 90000, 4);
