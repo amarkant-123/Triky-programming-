@@ -1,0 +1,17 @@
+                                   #Condition using in Sql Queries
+
+CREATE TABLE employees (
+  emp_id     INT PRIMARY KEY,
+  name       VARCHAR(50) NOT NULL,
+  dept_id    INT,
+  salary     DECIMAL(10,2) CHECK (salary > 0)
+);
+
+INSERT INTO employees (emp_id, name, dept_id, salary)
+VALUES (101, 'Ravi', 1, 50000);
+
+SELECT name, salary
+FROM employees
+WHERE salary >= 50000;
+
+
