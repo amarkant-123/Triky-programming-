@@ -1,0 +1,45 @@
+Sql queries performed operation using Arithmetic operator
+
+CREATE TABLE Student (
+    ID INT,
+    Name VARCHAR(30),
+    Marks INT,
+    Bonus INT,
+    Fees INT
+);
+
+INSERT INTO Student VALUES
+(1, 'Rahul', 80, 5, 1000),
+(2, 'Amit', 70, 10, 1500),
+(3, 'Priya', 90, 5, 2000),
+(4, 'Neha', 60, 15, 1200);
+
+                  #ADDITION OPERTOR
+SELECT Name, Marks, Bonus,
+       Marks + Bonus AS Total
+FROM Student;
+
+                  #SUBTRACTION OPERATOR
+SELECT Name, Marks, Bonus,
+       Marks - Bonus AS Difference
+FROM Student;
+
+                  #MULTIPLICATION OPERATOR
+SELECT Name, Marks,
+       Marks * 2 AS Double_Marks
+FROM Student;
+
+               #DIVISION OPERATOR
+SELECT Name, Fees,
+       Fees / 2 AS Half_Fees
+FROM Student;
+
+                  #MODULUS OPERATOR
+SELECT Name, Marks,
+       Marks % 7 AS Remainder
+FROM Student;
+
+SELECT Name, Fees,
+       Fees + 500 AS Updated_Fees
+FROM Student;
+
